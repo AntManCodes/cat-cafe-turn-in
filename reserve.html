@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserve a Spot — Purr &amp; Brew</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ── RESERVE HERO ── -->
+    <section class="contact-section">
+        <div class="anime-navbar-wrap">
+            <div class="anime-navbar-inner" id="animeNavInner">
+                <div class="acm-mascot" id="animeNavMascot">
+                    <div class="acm-pointer"></div>
+                    <div class="acm-head">
+                        <div class="acm-ear acm-ear-l"><div class="acm-ear-in"></div></div>
+                        <div class="acm-ear acm-ear-r"><div class="acm-ear-in"></div></div>
+                        <div class="acm-eye acm-eye-l"></div>
+                        <div class="acm-eye acm-eye-r"></div>
+                        <div class="acm-blush acm-blush-l"></div>
+                        <div class="acm-blush acm-blush-r"></div>
+                        <div class="acm-nose"></div>
+                        <div class="acm-whisker acm-wh-l1"></div>
+                        <div class="acm-whisker acm-wh-l2"></div>
+                        <div class="acm-whisker acm-wh-r1"></div>
+                        <div class="acm-whisker acm-wh-r2"></div>
+                    </div>
+                </div>
+                <nav class="anime-pill">
+                    <a href="index.html"   class="anime-pill-item">Home</a>
+                    <a href="menu.html"    class="anime-pill-item">Menu</a>
+                    <a href="adopt.html"   class="anime-pill-item">Adopt</a>
+                    <a href="reserve.html" class="anime-pill-item acm-active">Reserve</a>
+                </nav>
+            </div>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-left">
+                <p class="eyebrow light">Come Visit</p>
+                <h2 class="section-title light">Book your <em>purrfect</em> visit</h2>
+                <div class="info-block">
+                    <h4>Address</h4>
+                    <p>123 Whisker Lane, Brewton, CA 94102</p>
+                </div>
+                <div class="info-block">
+                    <h4>Hours</h4>
+                    <p>Mon – Fri: 8am – 8pm</p>
+                    <p>Sat – Sun: 9am – 9pm</p>
+                </div>
+                <div class="info-block">
+                    <h4>Reservations</h4>
+                    <p>(555) 123-4567</p>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form class="booking-form">
+                    <h3>Reserve a Spot</h3>
+                    <div class="form-row">
+                        <div class="field">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Jane Smith" required>
+                        </div>
+                        <div class="field">
+                            <label>Email</label>
+                            <input type="email" placeholder="jane@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="field">
+                            <label>Date</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="field">
+                            <label>Guests</label>
+                            <input type="number" placeholder="1–6" min="1" max="6" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label>Visit Type</label>
+                        <select>
+                            <option value="">Select a visit type…</option>
+                            <option>Café visit (open seating)</option>
+                            <option>Reserved play session with cats</option>
+                            <option>Adoption meet &amp; greet</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label>Notes</label>
+                        <textarea placeholder="Allergies, special requests, who you&rsquo;re bringing…"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full">Confirm Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="footer-logo">Purr &amp; Brew</span>
+                <p>Cat Café · Est. 2024</p>
+                <p class="tagline">Where every cup comes with a purr.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="adopt.html">Adopt</a>
+                <a href="reserve.html">Reserve</a>
+            </nav>
+            <div class="footer-newsletter">
+                <p>Get cat pics &amp; updates</p>
+                <div class="nl-row">
+                    <input type="email" placeholder="your@email.com">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Purr &amp; Brew Cat Café</p>
+            <p>Made with love &amp; espresso</p>
+        </div>
+    </footer>
+
+    <script>
+        // ── Anime Navbar Cat Mascot ──
+        (function () {
+            const inner  = document.getElementById('animeNavInner');
+            const pill   = inner && inner.querySelector('.anime-pill');
+            const mascot = document.getElementById('animeNavMascot');
+            if (!inner || !mascot) return;
+            function positionMascot() {
+                const active = pill.querySelector('.acm-active');
+                if (!active) return;
+                const pillRect = pill.getBoundingClientRect();
+                const itemRect = active.getBoundingClientRect();
+                mascot.style.left = (itemRect.left - pillRect.left + itemRect.width / 2) + 'px';
+            }
+            inner.querySelectorAll('.anime-pill-item').forEach(function (item) {
+                item.addEventListener('mouseenter', function () { inner.classList.add('is-hovering'); });
+                item.addEventListener('mouseleave', function () { inner.classList.remove('is-hovering'); });
+            });
+            positionMascot();
+            window.addEventListener('resize', positionMascot);
+        })();
+    </script>
+</body>
+</html>

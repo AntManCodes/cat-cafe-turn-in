@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt a Cat — Purr &amp; Brew</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ── 3D CAT SLIDER HERO ── -->
+    <div class="adopt-slider-banner">
+        <div class="anime-navbar-wrap">
+            <div class="anime-navbar-inner" id="animeNavInner">
+                <div class="acm-mascot" id="animeNavMascot">
+                    <div class="acm-pointer"></div>
+                    <div class="acm-head">
+                        <div class="acm-ear acm-ear-l"><div class="acm-ear-in"></div></div>
+                        <div class="acm-ear acm-ear-r"><div class="acm-ear-in"></div></div>
+                        <div class="acm-eye acm-eye-l"></div>
+                        <div class="acm-eye acm-eye-r"></div>
+                        <div class="acm-blush acm-blush-l"></div>
+                        <div class="acm-blush acm-blush-r"></div>
+                        <div class="acm-nose"></div>
+                        <div class="acm-whisker acm-wh-l1"></div>
+                        <div class="acm-whisker acm-wh-l2"></div>
+                        <div class="acm-whisker acm-wh-r1"></div>
+                        <div class="acm-whisker acm-wh-r2"></div>
+                    </div>
+                </div>
+                <nav class="anime-pill">
+                    <a href="index.html"   class="anime-pill-item">Home</a>
+                    <a href="menu.html"    class="anime-pill-item">Menu</a>
+                    <a href="adopt.html"   class="anime-pill-item acm-active">Adopt</a>
+                    <a href="reserve.html" class="anime-pill-item">Reserve</a>
+                </nav>
+            </div>
+        </div>
+        <div class="adopt-slider" style="--quantity: 10">
+            <div class="item" style="--position: 1"><img src="image/cat.1.webp" alt="Luna"></div>
+            <div class="item" style="--position: 2"><img src="image/cat.2.webp" alt="Marble"></div>
+            <div class="item" style="--position: 3"><img src="image/cat cafe 1.webp" alt="Mochi"></div>
+            <div class="item" style="--position: 4"><img src="image/cat cafe 2.avif" alt="Cleo"></div>
+            <div class="item" style="--position: 5"><img src="image/cat cafe 3.webp" alt="Noodle"></div>
+            <div class="item" style="--position: 6"><img src="image/cat cafe 5.webp" alt="Olive"></div>
+            <div class="item" style="--position: 7"><img src="image/cat cafe 6.jpg" alt="Biscuit"></div>
+            <div class="item" style="--position: 8"><img src="image/cat cafe 7.webp" alt="Pepper"></div>
+            <div class="item" style="--position: 9"><img src="image/cat cafe 10.jpg" alt="Toast"></div>
+            <div class="item" style="--position: 10"><img src="image/cat cafe last.jpg" alt="Pickles"></div>
+        </div>
+        <div class="adopt-slider-content">
+            <p class="eyebrow light">Find Your Forever Friend</p>
+            <h1 data-content="ADOPT">ADOPT</h1>
+            <p class="adopt-slider-sub">Every cat here is a rescue. Come in, fall in love — and maybe take someone home.</p>
+            <a href="#adopt-form" class="btn-primary adopt-slider-cta">Start an Application</a>
+        </div>
+    </div>
+
+    <!-- ── FILTER BAR ── -->
+    <div class="adopt-filter-bar">
+        <div class="adopt-filter-inner">
+            <span class="filter-label">Show:</span>
+            <button class="filter-btn active" data-filter="all">All Cats</button>
+            <button class="filter-btn" data-filter="available">Available</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="adopted">Adopted</button>
+        </div>
+    </div>
+
+    <!-- ── CATS GRID ── -->
+    <section class="adopt-grid-section">
+        <div class="adopt-grid" id="adopt-grid">
+
+            <!-- ── AVAILABLE ── -->
+            <div class="adopt-card" data-status="available">
+                <div class="adopt-card-img">
+                    <img src="image/cat.1.webp" alt="Luna" loading="lazy">
+                    <span class="adopt-status available">Available</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Luna</h3>
+                    <p class="cat-meta">Age 2 · Female · Domestic Shorthair</p>
+                    <p class="cat-desc">Luna is a gentle soul who loves cuddles and quiet afternoons. She gets along wonderfully with other cats and thrives in a calm, cozy home.</p>
+                    <a href="#adopt-form" class="btn-adopt">Start Application</a>
+                </div>
+            </div>
+
+            <div class="adopt-card" data-status="available">
+                <div class="adopt-card-img">
+                    <img src="image/cat cafe 1.webp" alt="Mochi" loading="lazy">
+                    <span class="adopt-status available">Available</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Mochi</h3>
+                    <p class="cat-meta">Age 3 · Male · Tabby Mix</p>
+                    <p class="cat-desc">Mochi is playful and curious — he&rsquo;ll investigate every corner of your home. Loves feather toys and will greet you at the door every single day.</p>
+                    <a href="#adopt-form" class="btn-adopt">Start Application</a>
+                </div>
+            </div>
+
+            <div class="adopt-card" data-status="available">
+                <div class="adopt-card-img">
+                    <img src="image/cat cafe 2.avif" alt="Cleo" loading="lazy">
+                    <span class="adopt-status available">Available</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Cleo</h3>
+                    <p class="cat-meta">Age 5 · Female · Siamese Mix</p>
+                    <p class="cat-desc">Cleo is calm and regal — she knows she&rsquo;s royalty. She prefers a quiet home where she can survey her kingdom from a sunny windowsill.</p>
+                    <a href="#adopt-form" class="btn-adopt">Start Application</a>
+                </div>
+            </div>
+
+            <div class="adopt-card" data-status="available">
+                <div class="adopt-card-img">
+                    <img src="image/cat cafe 3.webp" alt="Noodle" loading="lazy">
+                    <span class="adopt-status available">Available</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Noodle</h3>
+                    <p class="cat-meta">Age 2 · Male · Orange Tabby</p>
+                    <p class="cat-desc">Noodle is the ultimate lap cat. He&rsquo;ll claim the warmest spot in the house and stay there all day. A sleepy charmer who loves being near people.</p>
+                    <a href="#adopt-form" class="btn-adopt">Start Application</a>
+                </div>
+            </div>
+
+            <div class="adopt-card" data-status="available">
+                <div class="adopt-card-img">
+                    <img src="image/cat cafe 5.webp" alt="Olive" loading="lazy">
+                    <span class="adopt-status available">Available</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Olive</h3>
+                    <p class="cat-meta">Age 1 · Female · Tortoiseshell</p>
+                    <p class="cat-desc">Olive is bold and spirited. She loves to play but also knows when it&rsquo;s time to snuggle. Great with children and patient with other pets.</p>
+                    <a href="#adopt-form" class="btn-adopt">Start Application</a>
+                </div>
+            </div>
+
+            <!-- ── PENDING ── -->
+            <div class="adopt-card" data-status="pending">
+                <div class="adopt-card-img">
+                    <img src="image/cat cafe 6.jpg" alt="Biscuit" loading="lazy">
+                    <span class="adopt-status pending">Pending</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Biscuit</h3>
+                    <p class="cat-meta">Age 1 · Male · Domestic Shorthair</p>
+                    <p class="cat-desc">Biscuit is a bundle of energy who loves to zoom around at 3am and sleep it off by noon. His adoption is in progress — fingers crossed for this little guy!</p>
+                    <button class="btn-adopt disabled" disabled>Adoption in Progress</button>
+                </div>
+            </div>
+
+            <div class="adopt-card" data-status="pending">
+                <div class="adopt-card-img">
+                    <img src="image/cat cafe 7.webp" alt="Pepper" loading="lazy">
+                    <span class="adopt-status pending">Pending</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Pepper</h3>
+                    <p class="cat-meta">Age 4 · Female · Black &amp; White</p>
+                    <p class="cat-desc">Pepper is a lap-lover who purrs the moment you sit down. Her paperwork is being processed and we hope she finds her home very soon!</p>
+                    <button class="btn-adopt disabled" disabled>Adoption in Progress</button>
+                </div>
+            </div>
+
+            <!-- ── ADOPTED ── -->
+            <div class="adopt-card" data-status="adopted">
+                <div class="adopt-card-img">
+                    <img src="image/cat.2.webp" alt="Marble" loading="lazy">
+                    <span class="adopt-status adopted">Adopted</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Marble</h3>
+                    <p class="cat-meta">Age 3 · Female · Maine Coon Mix</p>
+                    <p class="cat-desc">Marble found her forever home in January 2025! She now lives with a lovely family in the suburbs and reportedly still insists on sitting on laptops.</p>
+                    <button class="btn-adopt disabled" disabled>Found a Home ♥</button>
+                </div>
+            </div>
+
+            <div class="adopt-card" data-status="adopted">
+                <div class="adopt-card-img">
+                    <img src="image/cat cafe 10.jpg" alt="Toast" loading="lazy">
+                    <span class="adopt-status adopted">Adopted</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Toast</h3>
+                    <p class="cat-meta">Age 2 · Male · Orange Tabby</p>
+                    <p class="cat-desc">Toast was adopted in November 2024. His new family sends us updates — he&rsquo;s become best friends with their golden retriever and now supervises all meals.</p>
+                    <button class="btn-adopt disabled" disabled>Found a Home ♥</button>
+                </div>
+            </div>
+
+            <div class="adopt-card" data-status="adopted">
+                <div class="adopt-card-img">
+                    <img src="image/cat cafe last.jpg" alt="Pickles" loading="lazy">
+                    <span class="adopt-status adopted">Adopted</span>
+                </div>
+                <div class="adopt-card-body">
+                    <h3>Pickles</h3>
+                    <p class="cat-meta">Age 6 · Male · Tuxedo</p>
+                    <p class="cat-desc">Pickles waited two years before finding his perfect match in March 2025. He now rules a quiet home with an elderly couple who adore him completely.</p>
+                    <button class="btn-adopt disabled" disabled>Found a Home ♥</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ── PROCESS + APPLICATION FORM ── -->
+    <section id="adopt-form" class="adopt-form-section">
+        <div class="adopt-form-grid">
+            <div class="adopt-form-left">
+                <p class="eyebrow light">The Process</p>
+                <h2 class="section-title light">How Adoption <em>Works</em></h2>
+                <div class="process-step">
+                    <span class="step-num">01</span>
+                    <div>
+                        <h4>Visit &amp; Meet</h4>
+                        <p>Come in for a coffee and spend time with our cats. No rush — take as long as you need to find your match.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <span class="step-num">02</span>
+                    <div>
+                        <h4>Submit an Application</h4>
+                        <p>Fill out our form and tell us about your home. We want every match to be a perfect one.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <span class="step-num">03</span>
+                    <div>
+                        <h4>Approval &amp; Home Check</h4>
+                        <p>Our team reviews your application and may arrange a brief, friendly home visit.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <span class="step-num">04</span>
+                    <div>
+                        <h4>Take Them Home</h4>
+                        <p>Once approved, your new companion comes home with a starter kit and all their health records.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="adopt-form-right">
+                <form class="booking-form">
+                    <h3>Adoption Application</h3>
+                    <div class="form-row">
+                        <div class="field">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Jane Smith" required>
+                        </div>
+                        <div class="field">
+                            <label>Email</label>
+                            <input type="email" placeholder="jane@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="field">
+                            <label>Phone</label>
+                            <input type="tel" placeholder="(555) 000-0000" required>
+                        </div>
+                        <div class="field">
+                            <label>Cat You&rsquo;re Interested In</label>
+                            <input type="text" placeholder="Luna, or &ldquo;Open to suggestions&rdquo;">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label>Home Type</label>
+                        <input type="text" placeholder="House / Apartment — yard, other pets, children?">
+                    </div>
+                    <div class="field">
+                        <label>Why do you want to adopt?</label>
+                        <textarea placeholder="Tell us a little about yourself and your home…"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="footer-logo">Purr &amp; Brew</span>
+                <p>Cat Café · Est. 2024</p>
+                <p class="tagline">Where every cup comes with a purr.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="adopt.html">Adopt</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Reserve</a>
+            </nav>
+            <div class="footer-newsletter">
+                <p>Get cat pics &amp; updates</p>
+                <div class="nl-row">
+                    <input type="email" placeholder="your@email.com">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Purr &amp; Brew Cat Café</p>
+            <p>Made with love &amp; espresso</p>
+        </div>
+    </footer>
+
+    <script src="paw-trail.js"></script>
+    <script>
+        // ── Anime Navbar Cat Mascot ──
+        (function () {
+            const inner  = document.getElementById('animeNavInner');
+            const pill   = inner && inner.querySelector('.anime-pill');
+            const mascot = document.getElementById('animeNavMascot');
+            if (!inner || !mascot) return;
+            function positionMascot() {
+                const active = pill.querySelector('.acm-active');
+                if (!active) return;
+                const pillRect = pill.getBoundingClientRect();
+                const itemRect = active.getBoundingClientRect();
+                mascot.style.left = (itemRect.left - pillRect.left + itemRect.width / 2) + 'px';
+            }
+            inner.querySelectorAll('.anime-pill-item').forEach(function (item) {
+                item.addEventListener('mouseenter', function () { inner.classList.add('is-hovering'); });
+                item.addEventListener('mouseleave', function () { inner.classList.remove('is-hovering'); });
+            });
+            positionMascot();
+            window.addEventListener('resize', positionMascot);
+        })();
+
+        // Filter
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.dataset.filter;
+                document.querySelectorAll('.adopt-card').forEach(card => {
+                    card.style.display = (filter === 'all' || card.dataset.status === filter) ? '' : 'none';
+                });
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', function(e) {
+                const t = document.querySelector(this.getAttribute('href'));
+                if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+            });
+        });
+    </script>
+</body>
+</html>
